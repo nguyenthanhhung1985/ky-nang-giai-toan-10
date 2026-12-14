@@ -1,2 +1,23 @@
-# ky-nang-giai-toan-10
-Toán 10
+# 📗 Kho Kỹ Năng Tự Luyện Toán 10 (Theo định hướng Công văn 7991)
+
+> **Quy tắc tự ôn hiệu quả (3 bước):**
+> 1. Đọc kỹ quy trình & 3 bẫy sai trước khi cầm bút.
+> 2. Tự giải ra giấy nháp ít nhất 5–10 phút rồi mới bấm mở **Gợi ý & Đáp số**.
+> 3. Nếu dùng **Gia sư AI** ở cuối trang, không xin giải hộ từ đầu — hãy nhập phần bài nháp để AI chỉ chỗ sai.
+
+---
+
+## 📑 Mục lục 9 Chương (Toán 10 – Kết nối tri thức)
+
+### Tập 1
+- ✅ [Chương I: Mệnh đề và Tập hợp](chuong-1-menh-de-va-tap-hop.md)
+- ⏳ Chương II: Bất phương trình và Hệ bất phương trình bậc nhất hai ẩn *(Đang cập nhật)*
+- ⏳ Chương III: Hệ thức lượng trong tam giác *(Đang cập nhật)*
+- ⏳ Chương IV: Vectơ *(Đang cập nhật)*
+- ⏳ Chương V: Các số đặc trưng của mẫu số liệu không ghép nhóm *(Đang cập nhật)*
+
+### Tập 2
+- ⏳ Chương VI: Hàm số, Đồ thị và Ứng dụng *(Đang cập nhật)*
+- ⏳ Chương VII: Phương pháp tọa độ trong mặt phẳng ($Oxy$) *(Đang cập nhật)*
+- ⏳ Chương VIII: Đại số tổ hợp *(Đang cập nhật)*
+- ⏳ Chương IX: Tính xác suất theo định nghĩa cổ điển *(Đang cập nhật)*
