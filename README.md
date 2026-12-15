@@ -12,7 +12,7 @@
 ### Tập 1
 - ✅ [Chương I: Mệnh đề và Tập hợp](chuong-1-menh-de-va-tap-hop.md)
 - ✅ [Chương II: Bất phương trình và Hệ bất phương trình bậc nhất hai ẩn](chuong-2-bat-phuong-trinh-hai-an.md)
-- ⏳ Chương III: Hệ thức lượng trong tam giác *(Đang cập nhật)*
+- ✅ [Chương III: Hệ thức lượng trong tâm giác](chuong-3-he-thuc-luong-trong-tam-giac.md)
 - ⏳ Chương IV: Vectơ *(Đang cập nhật)*
 - ⏳ Chương V: Các số đặc trưng của mẫu số liệu không ghép nhóm *(Đang cập nhật)*
 
