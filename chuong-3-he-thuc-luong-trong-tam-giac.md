@@ -8,7 +8,7 @@
 
 ### 1. Quy trình & Công thức cốt lõi
 Cho góc α (0° ≤ α ≤ 180°) có điểm biểu diễn M(x₀; y₀) trên nửa đường tròn đơn vị:
-- **Định nghĩa:** \(\sin\alpha = y_0\); \(\cos\alpha = x_0\); \(\tan\alpha = \frac{y_0}{x_0}\) (α ≠ 90°); \(\cot\alpha = \frac{x_0}{y_0}\) (0° < α < 180°).
+- **Định nghĩa:** $\sin\alpha = y_0$; $\cos\alpha = x_0$; $\tan\alpha = \frac{y_0}{x_0} (α ≠ 90°)$; $\cot\alpha = \frac{x_0}{y_0} (0° < α < 180°)$.
 - **Quy tắc dấu góc tù (90° < α < 180°):**
   + \(\sin\alpha > 0\) (luôn dương với mọi góc trong tam giác!).
   + \(\cos\alpha < 0\), \(\tan\alpha < 0\), \(\cot\alpha < 0\) (đều mang dấu **âm**!).
