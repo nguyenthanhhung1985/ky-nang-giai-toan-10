@@ -14,8 +14,8 @@
 - ✅ [Chương II: Bất phương trình và Hệ bất phương trình bậc nhất hai ẩn](chuong-2-bat-phuong-trinh-hai-an.md)
 - ✅ [Chương III: Hệ thức lượng trong tâm giác](chuong-3-he-thuc-luong-trong-tam-giac.md)
 - ✅ [Chương IV: Vecto](chuong-4-vecto.md)
-- ⏳ Chương V: Các số đặc trưng của mẫu số liệu không ghép nhóm *(Đang cập nhật)*
 
+- ✅ [Chương V: Các số đặc trưng của mẫu số liệu không ghép nhóm](chuong-5-cac-so-dac-trung-cua-msl-khong-ghep-nhom.md)
 ### Tập 2
 - ⏳ Chương VI: Hàm số, Đồ thị và Ứng dụng *(Đang cập nhật)*
 - ⏳ Chương VII: Phương pháp tọa độ trong mặt phẳng ($Oxy$) *(Đang cập nhật)*
