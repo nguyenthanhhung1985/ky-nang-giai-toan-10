@@ -108,8 +108,9 @@ Trong mặt phẳng tọa độ $Oxy$, cho $A(x_A; y_A)$, $B(x_B; y_B)$, $C(x_C;
 - **Biểu thức tọa độ của tích vô hướng:** Với $\vec{u} = (x_1; y_1)$ và $\vec{v} = (x_2; y_2)$:
   $$\vec{u} \cdot \vec{v} = x_1 x_2 + y_1 y_2 \quad \text{(hoành nhân hoành + tung nhân tung)}$$
 - **Hai ứng dụng quan trọng nhất:**
-  1. **Điều kiện vuông góc:** $\vec{u} \perp \vec{v} \iff \vec{u} \cdot \vec{v} = 0 \iff x_1 x_2 + y_1 y_2 = 0$.
-  2. **Tính góc giữa hai vectơ:**
+  1. **Điều kiện vuông góc:**
+     $\vec{u} \perp \vec{v} \iff \vec{u} \cdot \vec{v} = 0 \iff x_1 x_2 + y_1 y_2 = 0$.
+  3. **Tính góc giữa hai vectơ:**
      $$\cos(\vec{u}, \vec{v}) = \frac{\vec{u} \cdot \vec{v}}{|\vec{u}| \cdot |\vec{v}|} = \frac{x_1 x_2 + y_1 y_2}{\sqrt{x_1^2 + y_1^2} \cdot \sqrt{x_2^2 + y_2^2}}$$
 
 ### 2. Ba "cái bẫy" hay mất điểm
