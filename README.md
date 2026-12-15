@@ -19,5 +19,5 @@
 ### Tập 2
 - ✅ [Chương VI: Hàm số, đồ thị và ứng dụng](chuong-6-ham-so-do-thi-va-ung-dung.md)
 - ✅ [Chương VII: Phương pháp toạ độ trong mặt phẳng](chuong-7-phuong-phap-toa-do-trong-mat-phang.md)
-- ⏳ Chương VIII: Đại số tổ hợp *(Đang cập nhật)*
-- ⏳ Chương IX: Tính xác suất theo định nghĩa cổ điển *(Đang cập nhật)*
+- ✅ [Chương VIII: Đại số tổ hợp](chuong-8-dai-so-to-hop.md)
+- ✅ [Chương IX: Tính xác suất theo định nghĩa cổ điển](chuong-9-xac-suat-co-dien.md)
