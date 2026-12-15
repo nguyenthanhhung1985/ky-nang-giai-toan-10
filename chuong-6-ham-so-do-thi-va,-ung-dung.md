@@ -9,9 +9,9 @@
 ### 1. Quy trình chuẩn tìm tập xác định & xét chiều biến thiên
 Cho hàm số $y = f(x)$ xác định trên tập $D$:
 - **Bước 1 (Đặt điều kiện xác định):**
-  + Biểu thức mẫu $\frac{A(x)}{B(x)}$ cần $B(x) \ne 0$.
+  + Biểu thức mẫu $\dfrac{A(x)}{B(x)}$ cần $B(x) \ne 0$.
   + Biểu thức căn bậc chẵn $\sqrt{A(x)}$ cần $A(x) \ge 0$.
-  + Căn nằm ở mẫu $\frac{1}{\sqrt{A(x)}}$ cần $A(x) > 0$.
+  + Căn nằm ở mẫu $\dfrac{1}{\sqrt{A(x)}}$ cần $A(x) > 0$.
 - **Bước 2 (Kết luận tập xác định $D$):** Giao tất cả các điều kiện (nếu hàm cho bởi nhiều công thức trên các khoảng khác nhau thì hợp các khoảng/nửa khoảng xác định lại).
 - **Bước 3 (Xét đồng biến / nghịch biến trên khoảng $K \subset D$):**
   + **Đồng biến** trên $K$ (đồ thị đi **lên** từ trái sang phải): $\forall x_1, x_2 \in K,\; x_1 < x_2 \Rightarrow f(x_1) < f(x_2)$.
@@ -58,8 +58,8 @@ Cho hàm số bậc hai $y = ax^2 + bx + c$ ($a \ne 0$):
   + Hoành độ đỉnh $x_I = -\dfrac{b}{2a}$, tung độ đỉnh $y_I = f(x_I) = -\dfrac{\Delta}{4a}$.
   + Trục đối xứng là đường thẳng $x = -\dfrac{b}{2a}$.
 - **Bước 2 (Xác định chiều bề lõm & bảng biến thiên):**
-  + Nếu $a > 0$: bề lõm quay **lên**, hàm nghịch biến trên $\left(-\infty; -\frac{b}{2a}\right)$ và đồng biến trên $\left(-\frac{b}{2a}; +\infty\right)$. Đạt GTNN là $y_I$.
-  + Nếu $a < 0$: bề lõm quay **xuống**, hàm đồng biến trên $\left(-\infty; -\frac{b}{2a}\right)$ và nghịch biến trên $\left(-\frac{b}{2a}; +\infty\right)$. Đạt GTLN là $y_I$.
+  + Nếu $a > 0$: bề lõm quay **lên**, hàm nghịch biến trên $\left(-\infty; -\dfrac{b}{2a}\right)$ và đồng biến trên $\left(-\dfrac{b}{2a}; +\infty\right)$. Đạt GTNN là $y_I$.
+  + Nếu $a < 0$: bề lõm quay **xuống**, hàm đồng biến trên $\left(-\infty; -\dfrac{b}{2a}\right)$ và nghịch biến trên $\left(-\dfrac{b}{2a}; +\infty\right)$. Đạt GTLN là $y_I$.
 - **Bước 3 (Tìm GTLN/GTNN trên đoạn $[m; n]$):**
   + Kiểm tra xem $x_I$ có thuộc $[m; n]$ hay không.
   + Tính $f(m)$, $f(n)$ và $f(x_I)$ (nếu $x_I \in [m; n]$), sau đó so sánh để chọn số lớn nhất / nhỏ nhất.
