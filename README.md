@@ -14,9 +14,10 @@
 - ✅ [Chương II: Bất phương trình và Hệ bất phương trình bậc nhất hai ẩn](chuong-2-bat-phuong-trinh-hai-an.md)
 - ✅ [Chương III: Hệ thức lượng trong tam giác](chuong-3-he-thuc-luong-tam-giac.md)
 - ✅ [Chương IV: Vectơ](chuong-4-vecto.md)
-- ✅ [Chương V: Các số đặc trưng của mẫu số liệu không ghép nhóm](chuong-5-cac-so-dac-trung-cua-msl-khong-ghep-nhom.md)
+- ✅ [Chương V: Các số đặc trưng của mẫu số liệu không ghép nhóm](chuong-5-thong-ke-khong-ghep-nhom.md)
+
 ### Tập 2
-- ✅ [Chương VI: Hàm số, đồ thị và ứng dụng](chuong-6-ham-so-do-thi-va-ung-dung.md)
-- ✅ [Chương VII: Phương pháp toạ độ trong mặt phẳng](chuong-7-phuong-phap-toa-do-trong-mat-phang.md)
+- ✅ [Chương VI: Hàm số, Đồ thị và Ứng dụng](chuong-6-ham-so-va-tam-thuc-bac-hai.md)
+- ✅ [Chương VII: Phương pháp tọa độ trong mặt phẳng ($Oxy$)](chuong-7-toa-do-trong-mat-phang.md)
 - ✅ [Chương VIII: Đại số tổ hợp](chuong-8-dai-so-to-hop.md)
 - ✅ [Chương IX: Tính xác suất theo định nghĩa cổ điển](chuong-9-xac-suat-co-dien.md)
