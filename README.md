@@ -12,9 +12,8 @@
 ### Tập 1
 - ✅ [Chương I: Mệnh đề và Tập hợp](chuong-1-menh-de-va-tap-hop.md)
 - ✅ [Chương II: Bất phương trình và Hệ bất phương trình bậc nhất hai ẩn](chuong-2-bat-phuong-trinh-hai-an.md)
-- ✅ [Chương III: Hệ thức lượng trong tâm giác](chuong-3-he-thuc-luong-trong-tam-giac.md)
-- ✅ [Chương IV: Vecto](chuong-4-vecto.md)
-
+- ✅ [Chương III: Hệ thức lượng trong tam giác](chuong-3-he-thuc-luong-tam-giac.md)
+- ✅ [Chương IV: Vectơ](chuong-4-vecto.md)
 - ✅ [Chương V: Các số đặc trưng của mẫu số liệu không ghép nhóm](chuong-5-cac-so-dac-trung-cua-msl-khong-ghep-nhom.md)
 ### Tập 2
 - ✅ [Chương VI: Hàm số, đồ thị và ứng dụng](chuong-6-ham-so-do-thi-va-ung-dung.md)
