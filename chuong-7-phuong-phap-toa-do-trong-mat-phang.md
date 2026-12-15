@@ -61,12 +61,12 @@
 Cho hai đường thẳng $\Delta_1: a_1x + b_1y + c_1 = 0$ (VTPT $\vec{n}_1 = (a_1; b_1)$) và $\Delta_2: a_2x + b_2y + c_2 = 0$ (VTPT $\vec{n}_2 = (a_2; b_2)$):
 - **Xét vị trí tương đối:** Giải hệ phương trình $\begin{cases} a_1x + b_1y + c_1 = 0 \\ a_2x + b_2y + c_2 = 0 \end{cases}$ (hoặc lập tỉ số khi $a_2, b_2, c_2 \ne 0$):
   + Hệ có **1 nghiệm duy nhất** $\rightarrow$ cắt nhau (đặc biệt: $\Delta_1 \perp \Delta_2 \Leftrightarrow a_1a_2 + b_1b_2 = 0$).
-  + Hệ **vô nghiệm** $\rightarrow$ song song ($\frac{a_1}{a_2} = \frac{b_1}{b_2} \ne \frac{c_1}{c_2}$).
+  + Hệ **vô nghiệm** $\rightarrow$ song song ($\dfrac{a_1}{a_2} = \dfrac{b_1}{b_2} \ne \dfrac{c_1}{c_2}$).
   + Hệ **vô số nghiệm** $\rightarrow$ trùng nhau ($\frac{a_1}{a_2} = \frac{b_1}{b_2} = \frac{c_1}{c_2}$).
 - **Tính góc $\varphi$ giữa $\Delta_1$ và $\Delta_2$ ($0^\circ \le \varphi \le 90^\circ$):**
-  $$\cos\varphi = \frac{|\vec{n}_1 \cdot \vec{n}_2|}{|\vec{n}_1| \cdot |\vec{n}_2|} = \frac{|a_1a_2 + b_1b_2|}{\sqrt{a_1^2 + b_1^2}\sqrt{a_2^2 + b_2^2}}$$
+  $$\cos\varphi = \dfrac{|\vec{n}_1 \cdot \vec{n}_2|}{|\vec{n}_1| \cdot |\vec{n}_2|} = \frac{|a_1a_2 + b_1b_2|}{\sqrt{a_1^2 + b_1^2}\sqrt{a_2^2 + b_2^2}}$$
 - **Tính khoảng cách từ điểm $M_0(x_0; y_0)$ đến đường thẳng $\Delta: ax + by + c = 0$:**
-  $$d(M_0, \Delta) = \frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}$$
+  $$d(M_0, \Delta) = \dfrac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}$$
 
 ### 2. Ba "cái bẫy" hay mất điểm
 1. **Quên dấu giá trị tuyệt đối $|...|$ trong công thức góc giữa hai đường thẳng:** Dẫn tới tính ra $\cos\varphi < 0$ rồi kết luận góc tù (như $120^\circ, 135^\circ$), trong khi góc giữa hai đường thẳng **luôn $\le 90^\circ$**.
@@ -80,7 +80,7 @@ Cho hai đường thẳng $\Delta_1: a_1x + b_1y + c_1 = 0$ (VTPT $\vec{n}_1 = (
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 2.1</summary>
 
 - Áp dụng công thức khoảng cách từ $M(-3; 2)$ đến $\Delta: 3x - 4y - 3 = 0$:
-  $$d(M, \Delta) = \frac{|3\cdot (-3) - 4\cdot 2 - 3|}{\sqrt{3^2 + (-4)^2}} = \frac{|-9 - 8 - 3|}{\sqrt{9 + 16}} = \frac{|-20|}{5} = 4$$
+  $$d(M, \Delta) = \dfrac{|3\cdot (-3) - 4\cdot 2 - 3|}{\sqrt{3^2 + (-4)^2}} = \dfrac{|-9 - 8 - 3|}{\sqrt{9 + 16}} = \dfrac{|-20|}{5} = 4$$
 - **Đáp số:** `4` *(Bẫy: quên trị tuyệt đối ở tử số sẽ ra đáp số âm `-4`).*
 
 </details>
@@ -92,7 +92,7 @@ Cho hai đường thẳng $\Delta_1: a_1x + b_1y + c_1 = 0$ (VTPT $\vec{n}_1 = (
 
 - Đường thẳng $d_1$ có VTPT $\vec{n}_1 = (1; -3)$; đường thẳng $d_2$ có VTPT $\vec{n}_2 = (-2; 1)$.
 - Gọi $\varphi$ là góc giữa $d_1$ và $d_2$ ($0^\circ \le \varphi \le 90^\circ$), ta có:
-  $$\cos\varphi = \frac{|1\cdot (-2) + (-3)\cdot 1|}{\sqrt{1^2 + (-3)^2}\cdot\sqrt{(-2)^2 + 1^2}} = \frac{|-5|}{\sqrt{10}\cdot\sqrt{5}} = \frac{5}{5\sqrt{2}} = \frac{\sqrt{2}}{2}$$
+  $$\cos\varphi = \dfrac{|1\cdot (-2) + (-3)\cdot 1|}{\sqrt{1^2 + (-3)^2}\cdot\sqrt{(-2)^2 + 1^2}} = \dfrac{|-5|}{\sqrt{10}\cdot\sqrt{5}} = \dfrac{5}{5\sqrt{2}} = \dfrac{\sqrt{2}}{2}$$
 - Suy ra $\varphi = 45^\circ$.
 - **Đáp số:** `45` *(Bẫy: quên dấu trị tuyệt đối sẽ tính ra $\cos\varphi = -\dfrac{\sqrt{2}}{2}$, kết luận nhầm thành `135`).*
 
