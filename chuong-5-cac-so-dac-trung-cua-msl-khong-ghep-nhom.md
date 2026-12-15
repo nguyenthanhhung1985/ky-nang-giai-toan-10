@@ -146,4 +146,3 @@ Cho mẫu số liệu gồm $n$ giá trị $x_1, x_2, \dots, x_n$:
 ## 🤖 Hộp "Gia sư AI tự ôn" cho cả Chương V (Copy dán vào ChatGPT / Gemini)
 Nếu bị kẹt ở bất kỳ bài nào thuộc Chương V, bấm **Copy** khung dưới đây dán vào AI kèm đề bài và bước nháp của em:
 
-```text
