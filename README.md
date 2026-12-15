@@ -17,7 +17,7 @@
 
 - ✅ [Chương V: Các số đặc trưng của mẫu số liệu không ghép nhóm](chuong-5-cac-so-dac-trung-cua-msl-khong-ghep-nhom.md)
 ### Tập 2
-- ⏳ Chương VI: Hàm số, Đồ thị và Ứng dụng *(Đang cập nhật)*
+- ✅ [Chương VI: Hàm số, đồ thị và ứng dụng](chuong-6-ham-so-do-thi-va-ung-dung.md)
 - ⏳ Chương VII: Phương pháp tọa độ trong mặt phẳng ($Oxy$) *(Đang cập nhật)*
 - ⏳ Chương VIII: Đại số tổ hợp *(Đang cập nhật)*
 - ⏳ Chương IX: Tính xác suất theo định nghĩa cổ điển *(Đang cập nhật)*
