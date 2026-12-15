@@ -7,7 +7,7 @@
 ## 🔹 Kỹ năng 01: Giá trị lượng giác của góc từ 0° đến 180° (Bài 5)
 
 ### 1. Quy trình & Công thức cốt lõi
-Cho góc α (0° ≤ α ≤ 180°) có điểm biểu diễn M(x₀; y₀) trên nửa đường tròn đơn vị:
+Cho góc $\alpha$ (0° ≤ α ≤ 180°) có điểm biểu diễn M(x₀; y₀) trên nửa đường tròn đơn vị:
 - **Định nghĩa:** $\sin\alpha = y_0$; $\cos\alpha = x_0$; $\tan\alpha = \frac{y_0}{x_0}$ $(α ≠ 90°)$; $\cot\alpha = \frac{x_0}{y_0}$ $(0° < α < 180°)$.
 - **Quy tắc dấu góc tù $(90° < α < 180°)$:**
   + $\sin\alpha > 0$ (luôn dương với mọi góc trong tam giác!).
@@ -62,39 +62,39 @@ Trong tam giác $ABC$ có $BC = a$, $AC = b$, $AB = c$, nửa chu vi $p = \frac{
 - **5 công thức tính Diện tích tam giác S** *(chọn công thức khớp dữ kiện nhất)*:
   1. $S = \frac{1}{2}a h_a = \frac{1}{2}b h_b = \frac{1}{2}c h_c$ *(biết đáy và đường cao)*
   2. $S = \frac{1}{2}bc\sin A = \frac{1}{2}ac\sin B = \frac{1}{2}ab\sin C$ *(biết 2 cạnh và góc xen giữa)*
-  3. $S = \frac{abc}{4R}$ *(biết 3 cạnh và bán kính ngoại tiếp R)*
-  4. $S = p ⋅ r$ *(biết 3 cạnh và bán kính nội tiếp r)*
+  3. $S = \frac{abc}{4R}$ *(biết 3 cạnh và bán kính ngoại tiếp $R$)*
+  4. $S = p ⋅ r$ *(biết 3 cạnh và bán kính nội tiếp $r$)*
   5. **Công thức Heron:** $S = \sqrt{p(p-a)(p-b)(p-c)}$ *(biết độ dài 3 cạnh $a, b, c$)*
 
 ### 2. Ba "cái bẫy" hay mất điểm
 1. **Quên khai căn bậc hai khi tính cạnh từ Định lí Côsin:** Tính xong $a² = 49$ nhưng vội vàng ghi luôn $a = 49$ (đúng phải là $a = \sqrt{49} = 7$).
-2. **Nhầm lẫn 2R thành R trong Định lí Sin:** Viết \(\frac{a}{\sin A} = R\) thay vì 2R, dẫn đến tính bán kính đường tròn ngoại tiếp bị gấp đôi kết quả thật.
-3. **Nhầm nửa chu vi p thành chu vi 2p trong công thức Heron và S = p⋅ r:** Quên chia đôi tổng ba cạnh (\(p = \frac{a+b+c}{2}\)) trước khi thay vào căn thức.
+2. **Nhầm lẫn 2R thành R trong Định lí Sin:** Viết $\frac{a}{\sin A} = R$ thay vì $2R$, dẫn đến tính bán kính đường tròn ngoại tiếp bị gấp đôi kết quả thật.
+3. **Nhầm nửa chu vi $p$ thành chu vi $2p$ trong công thức Heron và $S = p⋅ r$:** Quên chia đôi tổng ba cạnh ($p = \frac{a+b+c}{2}$) trước khi thay vào căn thức.
 
 ### 3. Bài tập tự luyện (Kỹ năng 02)
-**Bài 2.1 (Định lí Côsin & Diện tích):** Cho tam giác ABC có AB = 5, AC = 8 và góc Â = 60°. Tính độ dài cạnh BC.
+**Bài 2.1 (Định lí Côsin & Diện tích):** Cho tam giác ABC có $AB = 5$, $AC = 8$ và góc $Â = 60°$. Tính độ dài cạnh $BC$.
 
 <details>
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 2.1</summary>
 
-- Kí hiệu c = AB = 5, b = AC = 8, cần tìm a = BC.
-- Áp dụng định lí Côsin tại đỉnh A:
-  \[a^2 = b^2 + c^2 - 2bc\cos A = 8^2 + 5^2 - 2\cdot 8\cdot 5\cdot \cos 60^\circ = 64 + 25 - 80\cdot \frac{1}{2} = 89 - 40 = 49\]
-- Suy ra \(BC = a = \sqrt{49} = 7\).
+- Kí hiệu $c = AB = 5$, $b = AC = 8$, cần tìm $a = BC$.
+- Áp dụng định lí Côsin tại đỉnh $A$:
+  $$a^2 = b^2 + c^2 - 2bc\cos A = 8^2 + 5^2 - 2\cdot 8\cdot 5\cdot \cos 60^\circ = 64 + 25 - 80\cdot \frac{1}{2} = 89 - 40 = 49$$
+- Suy ra $BC = a = \sqrt{49} = 7$.
 - **Đáp số:** `7` *(Bẫy: quên khai căn bậc hai ghi `49` hoặc để máy tính chế độ Radian).*
 
 </details>
 
-**Bài 2.2 (Công thức Heron & Bán kính nội tiếp r):** Cho tam giác ABC có độ dài ba cạnh là a = 13, b = 14, c = 15. Tính bán kính r của đường tròn nội tiếp tam giác ABC.
+**Bài 2.2 (Công thức Heron & Bán kính nội tiếp r):** Cho tam giác ABC có độ dài ba cạnh là $a = 13$, $b = 14$, $c = 15$. Tính bán kính $r$ của đường tròn nội tiếp tam giác $ABC$.
 
 <details>
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 2.2</summary>
 
-- Tính nửa chu vi tam giác: \(p = \frac{a + b + c}{2} = \frac{13 + 14 + 15}{2} = 21\).
-- Áp dụng công thức Heron tính diện tích tam giác ABC:
-  \[S = \sqrt{p(p-a)(p-b)(p-c)} = \sqrt{21 \cdot (21-13) \cdot (21-14) \cdot (21-15)} = \sqrt{21 \cdot 8 \cdot 7 \cdot 6} = \sqrt{7056} = 84\]
-- Từ công thức \(S = p \cdot r \Rightarrow r = \frac{S}{p} = \frac{84}{21} = 4\).
-- **Đáp số:** `4` *(Bẫy: quên chia 2 khi tính p lấy p = 42 sẽ ra sai toàn bộ).*
+- Tính nửa chu vi tam giác: $p = \frac{a + b + c}{2} = \frac{13 + 14 + 15}{2} = 21$.
+- Áp dụng công thức Heron tính diện tích tam giác $ABC$:
+  $$S = \sqrt{p(p-a)(p-b)(p-c)} = \sqrt{21 \cdot (21-13) \cdot (21-14) \cdot (21-15)} = \sqrt{21 \cdot 8 \cdot 7 \cdot 6} = \sqrt{7056} = 84$$
+- Từ công thức $S = p \cdot r \Rightarrow r = \frac{S}{p} = \frac{84}{21} = 4$.
+- **Đáp số:** `4` *(Bẫy: quên chia 2 khi tính $p$ lấy $p = 42$ sẽ ra sai toàn bộ).*
 
 </details>
 
