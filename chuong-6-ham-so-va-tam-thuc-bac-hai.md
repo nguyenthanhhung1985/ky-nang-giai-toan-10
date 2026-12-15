@@ -1,18 +1,18 @@
 # 📘 Chương VI: Hàm số, Đồ thị & Tam thức bậc hai (Toán 10)
 
-> **Cách tự ôn:** Nhớ công thức đỉnh Parabol $x_I = -\frac{b}{2a}$, luôn **xét riêng trường hợp hệ số $a = 0$** khi gặp bài tam thức bậc hai chứa tham số, và **đặt điều kiện $g(x) \ge 0$** khi giải $\sqrt{f(x)} = g(x)$.
+> **Cách tự ôn:** Nhớ công thức đỉnh Parabol $x_I = -\dfrac{b}{2a}$, luôn **xét riêng trường hợp hệ số $a = 0$** khi gặp bài tam thức bậc hai chứa tham số, và **đặt điều kiện $g(x) \ge 0$** khi giải $\sqrt{f(x)} = g(x)$.
 
 ---
 
 ## 🔹 Kỹ năng 01: Hàm số bậc hai & Parabol thực tế (Bài 15 & 16)
 
 ### 1. Công thức chuẩn cho Parabol $(P): y = ax^2 + bx + c$ ($a \ne 0$)
-- **Tọa độ đỉnh:** $I\left(-\frac{b}{2a};\; -\frac{\Delta}{4a}\right)$ (thay $x_I = -\frac{b}{2a}$ vào $y$ để tìm $y_I$ cho nhanh).
-- **Trục đối xứng:** $x = -\frac{b}{2a}$.
+- **Tọa độ đỉnh:** $I\left(-\dfrac{b}{2a};\; -\dfrac{\Delta}{4a}\right)$ (thay $x_I = -\dfrac{b}{2a}$ vào $y$ để tìm $y_I$ cho nhanh).
+- **Trục đối xứng:** $x = -\dfrac{b}{2a}$.
 - **Bài toán cổng / cầu vòm Parabol thực tế:** Đặt gốc $O$ tại **chính giữa chân cổng** trên mặt đất ($Ox$), trục $Oy$ đi qua đỉnh $\Rightarrow$ phương trình có dạng gọn $y = ax^2 + h$ (với $h$ là chiều cao cổng).
 
 ### 2. Ba "cái bẫy" hay mất điểm
-1. **Nhầm dấu hoành độ đỉnh:** Ghi $x_I = \frac{b}{2a}$ (quên dấu trừ!).
+1. **Nhầm dấu hoành độ đỉnh:** Ghi $x_I = \dfrac{b}{2a}$ (quên dấu trừ!).
 2. **Đặt nhầm tọa độ bề rộng cổng:** Cổng rộng $4\text{ m}$ đặt $O$ ở giữa thì hai chân cổng là $x = -2$ và $x = 2$ (không phải $x = 4$).
 3. **Đảo chiều đồng biến/nghịch biến** khi $a < 0$ so với $a > 0$.
 
@@ -22,7 +22,7 @@
 <details>
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 1.1</summary>
 
-- Hoành độ đỉnh: $x_I = -\frac{-8}{2\cdot 2} = 2$.
+- Hoành độ đỉnh: $x_I = -\dfrac{-8}{2\cdot 2} = 2$.
 - Tung độ đỉnh: $y_I = 2\cdot 2^2 - 8\cdot 2 + 5 = 8 - 16 + 5 = -3$.
 - Tổng $x_I + y_I = 2 + (-3) = -1$.
 - **Đáp số:** `-1`
