@@ -19,7 +19,9 @@
 3. **Thay thẳng tọa độ $M$ vào dạng tham số** để tính khoảng cách (phải chuyển đường thẳng về dạng tổng quát $Ax + By + C = 0$ trước!).
 
 ### 3. Bài tập tự luyện (Kỹ năng 01)
-**Bài 1.1 (Khoảng cách từ điểm đến đường thẳng):** Trong mặt phẳng $Oxy$, cho đường thẳng $\Delta: \begin{cases} x = 1 + 3t \\ y = 2 - 4t \end{cases}$ và điểm $M(4; 5)$. Tính khoảng cách từ $M$ đến $\Delta$.
+**Bài 1.1 (Khoảng cách từ điểm đến đường thẳng):** Trong mặt phẳng $Oxy$, cho đường thẳng $\Delta: 
+\begin{cases} x = 1 + 3t \\ 
+y = 2 - 4t \end{cases}$ và điểm $M(4; 5)$. Tính khoảng cách từ $M$ đến $\Delta$.
 
 <details>
 <summary>👉 Bấm xem Gợi ý & Đáp số Bài 1.1</summary>
