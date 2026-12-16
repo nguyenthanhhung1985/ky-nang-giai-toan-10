@@ -14,7 +14,7 @@
   + Đổi dấu so sánh khi phủ định: $>$ thành $\le$; $<$ thành $\ge$; $=$ thành $\ne$; *"và"* thành *"hoặc"*; *"chia hết cho"* thành *"không chia hết cho"*.
 
 ### 2. Ba "cái bẫy" hay mất điểm
-1. **Phủ định thiếu dấu `=`:** Phủ định của "$x > 2$" lại viết nhầm thành "$x < 2$" (đúng phải là "$x \le 2$").
+1. **Phủ định thiếu dấu `=`:** Phủ định của $x > 2$ lại viết nhầm thành $x < 2$ (đúng phải là $x \le 2$).
 2. **Chỉ đổi tính chất mà quên đổi $\forall \leftrightarrow \exists$:** Phủ định của $\forall x \in \mathbb{R}, x^2 \ge 0$ lại viết thành $\forall x \in \mathbb{R}, x^2 < 0$ (sai — phải đổi $\forall$ thành $\exists$!).
 3. **Nhầm mệnh đề đảo ($Q \Rightarrow P$) với mệnh đề phủ định.**
 
