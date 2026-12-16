@@ -47,7 +47,7 @@
 
 ## 🔹 Kỹ năng 02: Tọa độ Vectơ $Oxy$ & Điều kiện Cùng phương – Vuông góc (Bài 10 & 11)
 
-### 1. Công thức tọa độ chuẩn ($A(x_A; y_A),\; B(x_B; y_B),\; \vec{a} = (x_1; y_1),\; \vec{b} = (x_2; y_2)$)
+### 1. Công thức tọa độ chuẩn ( $A(x_A; y_A),\; B(x_B; y_B),\; \vec{a} = (x_1; y_1),\; \vec{b} = (x_2; y_2)$ )
 - **Tọa độ vectơ & Độ dài:** $\vec{AB} = (x_B - x_A;\; y_B - y_A)$ (**sau trừ trước**); $\quad|\vec{a}| = \sqrt{x_1^2 + y_1^2}$.
 - **Trung điểm $I$ & Trọng tâm $G$:** $I\left(\frac{x_A+x_B}{2};\; \frac{y_A+y_B}{2}\right)$; $\quad G\left(\frac{x_A+x_B+x_C}{3};\; \frac{y_A+y_B+y_C}{3}\right)$.
 - **Điều kiện Cùng phương (3 điểm $A, B, C$ thẳng hàng):** $\vec{AB}, \vec{AC}$ cùng phương $\Leftrightarrow x_1y_2 - x_2y_1 = 0$ (**nhân chéo trừ nhau bằng $0$**).
