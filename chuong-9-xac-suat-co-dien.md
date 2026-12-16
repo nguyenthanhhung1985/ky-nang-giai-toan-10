@@ -14,7 +14,7 @@
 ### 2. Ba "cái bẫy" hay mất điểm
 1. **Bỏ sót thứ tự khi gieo xúc xắc / tung đồng xu 2 lần:** Kết quả $(2; 6)$ và $(6; 2)$ là **2 kết quả khác nhau** trong $n(\Omega) = 36$.
 2. **Nhầm điều kiện "Tích 2 số là số chẵn":** Tích $a \cdot b$ chẵn xảy ra khi **chỉ cần ít nhất 1 số chẵn** (chẵn $\times$ chẵn, hoặc chẵn $\times$ lẻ), nên dùng biến cố đối là *cả 2 số đều lẻ* sẽ nhanh và chính xác hơn nhiều.
-3. **Tính xác suất ra lớn hơn $1$** (do đếm nhầm $n(A) > n(\Omega)$).
+3. **Tính xác suất ra lớn hơn $1$** (do đếm nhầm $n(A) > n(\Omega)$ ).
 
 ### 3. Bài tập tự luyện (Kỹ năng 01)
 **Bài 1.1 (Bẫy thứ tự gieo 2 lần xúc xắc):** Gieo một con xúc xắc cân đối và đồng chất $2$ lần liên tiếp. Tính xác suất để tổng số chấm xuất hiện trong hai lần gieo bằng $8$ (làm tròn kết quả đến hàng phần trăm).
