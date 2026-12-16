@@ -47,9 +47,9 @@
 
 ### 1. Quy tắc chuẩn
 - **Định lí dấu Tam thức bậc hai $f(x) = ax^2 + bx + c$ ($a \ne 0$):**
-  + $f(x) > 0,\; \forall x \in \mathbb{R} \Leftrightarrow \begin{cases} a > 0 \\ \Delta < 0 \end{cases}$ (nếu là $\ge 0$ thì $\Delta \le 0$).
-  + $f(x) < 0,\; \forall x \in \mathbb{R} \Leftrightarrow \begin{cases} a < 0 \\ \Delta < 0 \end{cases}$ (nếu là $\le 0$ thì $\Delta \le 0$).
-  + *(Nếu hệ số $a $ chứa tham số $m$, **LUÔN xét riêng trường hợp $a = 0$ trước**!).*
++ $f(x) > 0,\; \forall x \in \mathbb{R} \Leftrightarrow \begin{cases} a > 0 \\ \Delta < 0 \end{cases}$ (nếu là $\ge 0$ thì $\Delta \le 0$).
++ $f(x) < 0,\; \forall x \in \mathbb{R} \Leftrightarrow \begin{cases} a < 0 \\ \Delta < 0 \end{cases}$ (nếu là $\le 0$ thì $\Delta \le 0$).
++ (Nếu hệ số $a $ chứa tham số $m$, **LUÔN xét riêng trường hợp $a = 0$ trước**!).
 - **Phương trình $\sqrt{f(x)} = g(x)$:** Bình phương hai vế $\Rightarrow$ tìm được nghiệm $x$ xong **BẮT BUỘC thử lại** vào điều kiện $g(x) \ge 0$ và $f(x) \ge 0$ (hoặc thay thẳng vào phương trình gốc kiểm tra).
 
 ### 2. Ba "cái bẫy" hay mất điểm
