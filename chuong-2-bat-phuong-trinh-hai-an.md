@@ -9,7 +9,7 @@
 ### 1. Quy trình biểu diễn miền nghiệm (3 bước chuẩn)
 Cho bất phương trình $ax + by \le c$ (hoặc $<, \ge, >$ với $a, b$ không đồng thời bằng $0$):
 - **Bước 1 (Vẽ đường bờ):** Vẽ đường thẳng $d: ax + by = c$. Dùng nét liền nếu có dấu $=$, nét đứt nếu là $<, >$.
-- **Bước 2 (Chọn điểm thử):** Chọn 1 điểm $M_0(x_0; y_0)$ không nằm trên $d$ (nếu $c \ne 0$ ưu tiên chọn $O(0; 0)$).
+- **Bước 2 (Chọn điểm thử):** Chọn 1 điểm $M_0(x_0; y_0)$ không nằm trên $d$ (nếu $c \ne 0$ ưu tiên chọn $O(0; 0)$ ).
 - **Bước 3 (Kết luận):** Thay $(x_0; y_0)$ vào bất phương trình: đúng $\rightarrow$ giữ nửa mặt phẳng chứa $M_0$; sai $\rightarrow$ gạch bỏ nửa mặt phẳng chứa $M_0$.
 
 ### 2. Ba "cái bẫy" hay mất điểm
