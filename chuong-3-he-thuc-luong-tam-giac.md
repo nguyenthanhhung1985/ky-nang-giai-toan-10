@@ -13,10 +13,10 @@
   + Nếu $\alpha$ **tù** ($90^\circ < \alpha < 180^\circ$): $\cos\alpha < 0,\; \tan\alpha < 0,\; \cot\alpha < 0$.
 - **Góc bù nhau:** $\sin(180^\circ - \alpha) = \sin\alpha \quad | \quad \cos(180^\circ - \alpha) = -\cos\alpha$.
 - **Góc phụ nhau:** $\sin(90^\circ - \alpha) = \cos\alpha$.
-- **Hệ thức cơ bản:** $\sin^2\alpha + \cos^2\alpha = 1$; $\quad 1 + \tan^2\alpha = \frac{1}{\cos^2\alpha}$ ($\alpha \ne 90^\circ$).
+- **Hệ thức cơ bản:** $\sin^2\alpha + \cos^2\alpha = 1$; $\quad 1 + \tan^2\alpha = \dfrac{1}{\cos^2\alpha}$ ($\alpha \ne 90^\circ$).
 
 ### 2. Ba "cái bẫy" hay mất điểm
-1. **Quên lấy dấu âm khi $\alpha$ là góc tù:** Biết $\sin\alpha = \frac{3}{5}$ và $90^\circ < \alpha < 180^\circ$, khi khai căn $\cos\alpha = \pm\sqrt{1 - \sin^2\alpha}$ lại lấy dấu `+` là sai toàn bộ bài!
+1. **Quên lấy dấu âm khi $\alpha$ là góc tù:** Biết $\sin\alpha = \dfrac{3}{5}$ và $90^\circ < \alpha < 180^\circ$, khi khai căn $\cos\alpha = \pm\sqrt{1 - \sin^2\alpha}$ lại lấy dấu `+` là sai toàn bộ bài!
 2. **Nhầm công thức góc bù với góc phụ:** Nhớ sai thành $\cos(180^\circ - \alpha) = \cos\alpha$ (quên dấu trừ!).
 3. **Để máy tính ở chế độ `Radian (R)` khi bấm góc độ.**
 
